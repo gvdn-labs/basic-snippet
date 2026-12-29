@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80" role="img" aria-labelledby="title">
+  <title id="title">[LOGO_CLIENTE]</title>
+  <rect width="240" height="80" rx="8" fill="#e9ecef" stroke="#adb5bd" stroke-dasharray="6 4"/>
+  <text x="120" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#6c757d">[LOGO_CLIENTE]</text>
+</svg>

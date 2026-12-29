@@ -1,0 +1,5 @@
+# Il dataset demo in /data/ non deve essere indicizzato dai motori di ricerca.
+# Nota: robots.txt tiene lontani i crawler, non gli utenti: qualsiasi file
+# statico servito dal sito resta scaricabile da chiunque ne conosca l'URL.
+User-agent: *
+Disallow: /data/

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>[NOME_CLIENTE] | [TITOLO_FAQ]</title>
+    <meta name="title" content="[NOME_CLIENTE] - [TITOLO_FAQ]">
+    <meta name="description" content="[DESCRIZIONE_FAQ]">
+    <meta name="robots" content="all, follow">
+    <!-- Per contenuti non pubblici: robots "noindex, nofollow" + dati SOLO via API (vedi README) -->
+    <!-- <meta name="robots" content="noindex, nofollow"> -->
+    <link rel="canonical" href="https://example.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com/">
+    <meta property="og:title" content="[NOME_CLIENTE] - [TITOLO_FAQ]">
+    <meta property="og:description" content="[DESCRIZIONE_FAQ]">
+    <meta property="og:image" content="img/logo-placeholder.svg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://example.com/">
+    <meta property="twitter:title" content="[NOME_CLIENTE] - [TITOLO_FAQ]">
+    <meta property="twitter:description" content="[DESCRIZIONE_FAQ]">
+    <meta property="twitter:image" content="img/logo-placeholder.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <!-- [INSERIRE_QUI_EVENTUALE_SISTEMA_ANALYTICS] -->
+  </head>
+  <body>
+    <main class="container">
+      <img class="logo" src="img/logo-placeholder.svg" alt="[LOGO_CLIENTE]" width="240" height="80">
+
+      <section class="faq-box">
+        <h1>[TITOLO_FAQ]</h1>
+        <p class="hint">[DESCRIZIONE_FAQ]</p>
+        <label class="sr-only" for="search">[TESTO_CAMPO_RICERCA]</label>
+        <input type="search" id="search" class="search-input" placeholder="[TESTO_CAMPO_RICERCA]" autocomplete="off" spellcheck="false">
+        <div id="faq-list" class="faq-list" aria-live="polite"></div>
+      </section>
+
+      <footer>
+        <p>&copy; [ANNO] - [NOME_CLIENTE]</p>
+        <ul class="links">
+          <li><a href="https://example.com/" target="_blank" rel="noopener noreferrer">[TESTO_LINK_1]</a></li>
+          <li><a href="https://example.com/" target="_blank" rel="noopener noreferrer">[TESTO_LINK_2]</a></li>
+        </ul>
+      </footer>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
