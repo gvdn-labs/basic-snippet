@@ -28,3 +28,14 @@ Gli snippet in modalità statica sono pensati per **dati pubblici**: qualsiasi f
 - `tool-search/` — snippet di ricerca su elenco
 - `faq-search/` — snippet FAQ con filtro
 - Ogni snippet è autocontenuto: per usarne uno basta copiare la sua cartella.
+
+---
+
+## 🔒 Versione supportata?
+
+Questi snippet sono **free e open source**: copi, incolli, modifichi.
+Se ti serve una versione **supportata**, un componente su misura o un **audit** del tuo sito che li usa, lavoriamo insieme:
+
+👉 **[Prenota l'audit su ctrlspc.com](https://ctrlspc.com/checkout/consulenza/)**
+
+Sito: [ctrlspc.com](https://ctrlspc.com) — automazioni e AI per aziende.
